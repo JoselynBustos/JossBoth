@@ -1,0 +1,23 @@
+# Secretos locales (no subir a GitHub)
+token.txt
+credenciales.txt
+.env
+*.env
+
+# Compilados Maven / Java
+target/
+*.jar
+*.class
+
+# IDE / Sistema
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Archivos locales de estudio y arranque rapido
+*.pdf
+*.bat
+capturas/
+*_postman_collection.json
